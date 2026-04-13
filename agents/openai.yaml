@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily German Bites"
+  short_description: "Daily German micro-learning coach"
+  default_prompt: "Use $daily-german-bites to initialize the plan, build today's session prompt, and generate a message-ready German lesson."

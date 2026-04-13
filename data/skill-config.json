@@ -1,0 +1,27 @@
+{
+  "program_name": "Daily German Bites",
+  "target_language": "German",
+  "explanation_language": "Chinese",
+  "review_intervals_days": [1, 2, 7, 30],
+  "delivery_targets": ["email", "Telegram", "WhatsApp", "chat"],
+  "sessions": {
+    "morning": {
+      "start_hour": 0,
+      "end_hour": 10,
+      "duration_minutes": 15,
+      "label": "Morning"
+    },
+    "noon": {
+      "start_hour": 11,
+      "end_hour": 14,
+      "duration_minutes": 15,
+      "label": "Noon"
+    },
+    "evening": {
+      "start_hour": 15,
+      "end_hour": 23,
+      "duration_minutes": 30,
+      "label": "Evening"
+    }
+  }
+}
